@@ -14,6 +14,11 @@ After scoring your habit, a pop-up message box will tell you how many XP, HP, Ma
 
 ![](http://virtueacademy.us/images/ankiHRPG_msgbox.png)
 
+## Installation
+Install ankiHRPG_v1.0.py to $HOME/Anki/addons/ directory Start Ank and run Tools >> Setup HabitRPG enter userID and apiKey from HabitRPG
+
+Habitica userID and apiKey: These are **NOT** your username and password! See the API section of the settings menu in habitica: [https://habitrpg.com/#/options/settings/api](https://habitrpg.com/#/options/settings/api)
+
 ## Configuration
 Several options can be configured by editing the addon.
 * hrpg_sched = the payout schedule. Set to the number of points needed to score the Habitica habit.
