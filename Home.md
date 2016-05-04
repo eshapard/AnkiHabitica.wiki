@@ -37,5 +37,5 @@ Apparently, video game players start to get impatient when the progress bar is a
 
 Once your points cross the hrpg_threshold, you'll get an extra point every time your score increases. This will effectively double the speed of your progress bar at that point.
 
-### New in version 1.2
+#### New in version 1.2
 Better error handling for when the configuration file is not set up correctly. Add-on now gives informative error messages.
