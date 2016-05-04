@@ -1,6 +1,6 @@
 Welcome to the AnkiHRPG wiki!
 
-# New version: ankiHRPG version 1.0!
+# New version: ankiHRPG version 1.2!
 
 This new version places a progress bar on the bottom of the review screen.
 
@@ -15,7 +15,7 @@ After scoring your habit, a pop-up message box will tell you how many XP, HP, Ma
 ![](http://virtueacademy.us/images/ankiHRPG_msgbox.png)
 
 ## Installation
-Install [ankiHRPG_v1.0.py](../) to $HOME/Anki/addons/ directory Start Ank and run Tools >> Setup HabitRPG enter userID and apiKey from HabitRPG
+Install [ankiHRPG_v1.2.py](../) to $HOME/Anki/addons/ directory Start Ank and run Tools >> Setup HabitRPG enter userID and apiKey from HabitRPG
 
 Habitica userID and apiKey: These are **NOT** your username and password! See the API section of the settings menu in habitica: [https://habitrpg.com/#/options/settings/api](https://habitrpg.com/#/options/settings/api)
 
@@ -36,3 +36,6 @@ Finishing a deck is error-prone. As is, the addon gives you points every time yo
 Apparently, video game players start to get impatient when the progress bar is around 80% or so. If you speed up how quickly they retain points after 80%, you'll get a higher retention rate of players. See Tom Chatfield's TED talk for more: [https://www.ted.com/talks/tom_chatfield_7_ways_games_reward_the_brain?language=en](https://www.ted.com/talks/tom_chatfield_7_ways_games_reward_the_brain?language=en)
 
 Once your points cross the hrpg_threshold, you'll get an extra point every time your score increases. This will effectively double the speed of your progress bar at that point.
+
+### New in version 1.2
+Better error handling for when the configuration file is not set up correctly. Add-on now gives informative error messages.
