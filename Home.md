@@ -23,7 +23,7 @@ Habitica userID and apiKey: These are **NOT** your username and password! See th
 Several options can be configured by editing the addon.
 * hrpg_sched = the payout schedule. Set to the number of points needed to score the Habitica habit.
 * hrpg_threshold = after your points reach this level, you earn points twice as quickly. Video game research shows that increasing the speed of the progress bar around 80% increases player retention and engagement.
-* hrpg_step = how many points are represented by each tick of the progress bar. Good if you have a high payout schedule.
+* hrpg_step = how many points are represented by each tick of the progress bar. Increase this if you have a high payout schedule. Aim for a progress bar of 10-15 ticks.
 * hrpg_tries_eq = scoring this many cards as incorrect (the again button) is the equivalent of a correct answer (gives you one point on the progress bar).
 * hrpg_barcolor = the highlight color of the progress bar
 * hrpg_barbgcolor = the background color of the progress bar
