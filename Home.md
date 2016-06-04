@@ -1,6 +1,6 @@
 Welcome to the AnkiHRPG wiki!
 
-# New version: ankiHRPG version 1.2!
+# Stable version: ankiHRPG version 1.2
 
 This new version places a progress bar on the bottom of the review screen.
 
