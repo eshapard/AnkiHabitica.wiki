@@ -1,10 +1,15 @@
 Welcome to the AnkiHRPG wiki!
 
-# Stable version: ankiHRPG version 1.2
+# Stable version: ankiHRPG version 2.0
 
-This new version places a progress bar on the bottom of the review screen.
+This new version places a progress bar on the bottom of the review screen. 
 
-![](http://virtueacademy.us/images/ankiHRPG_progbar.png)
+![](http://virtueacademy.us/images/AnkiHabitica_progbar.png)
+
+* Progress Bar: Progresses as you answer cards, complete decks, etc.
+* Health %: Your Habitica avatar's health as a percentage.
+* XP %: Your Habitica avatar's experience points as a percentage of points needed to level up.
+* Mana %: Your Habitica avatar's mana points as a percentage.
 
 As you review, you earn points by answering questions, (optionally) hitting timeboxes, and (optionally) clearing decks.
 
@@ -12,7 +17,7 @@ As you earn points, your progress bar advances and once it reaches the end, the 
 
 After scoring your habit, a pop-up message box will tell you how many XP, HP, Mana, and Gold points you earned (if any) and it will announce if you've leveled up.
 
-![](http://virtueacademy.us/images/ankiHRPG_msgbox.png)
+![](http://virtueacademy.us/images/AnkiHabitica_msgbox.png)
 
 ## Installation
 Install [ankiHRPG_v1.2.py](../) to $HOME/Anki/addons/ directory Start Ank and run Tools >> Setup HabitRPG enter userID and apiKey from HabitRPG
