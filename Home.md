@@ -26,6 +26,10 @@ After scoring your habit, a pop-up message box will tell you how many XP, HP, Ma
 ![](http://virtueacademy.us/images/AnkiHabitica_msgbox.png)
 
 ## Installation
+### Auto Install
+In Anki, go to Tools >> Addons >> Browse & Install... and enter code 954979168.
+
+### Manual Install
 Install [ankihabitica.py](../tree/master/AnkiHabitica_v2.0) and the AnkiHabitica sub-directory to $HOME/Anki/addons/ directory Start Ank and run Tools >> Anki Habitica >> Setup Anki Habitica enter userID and apiKey from Habitica.
 
 Habitica userID and apiKey: These are **NOT** your username and password! See the API section of the settings menu in habitica: [https://habitrpg.com/#/options/settings/api](https://habitrpg.com/#/options/settings/api)
