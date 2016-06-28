@@ -56,9 +56,9 @@ AnkiHabitica stores some necessary information in the notes field of your Habiti
 
 The *Score Habitica Backlog* function is limited to scoring your habit a maximum of 25 times in a row. This is to prevent the application from appearing to hang; causing the user to think Anki has crashed. In future versions, I may implement a progress bar notification, but for now, this is how it is.
 
-Apparently, video game players start to get impatient when the progress bar is around 80% or so. If you speed up how quickly they retain points after 80%, you'll get a higher retention rate of players. See Tom Chatfield's TED talk for more: [https://www.ted.com/talks/tom_chatfield_7_ways_games_reward_the_brain?language=en](https://www.ted.com/talks/tom_chatfield_7_ways_games_reward_the_brain?language=en)
+Apparently, video game players start to get impatient when the progress bar is around 80% or so. If you speed up how quickly they acquire points after 80%, you'll get a higher retention rate of players. See Tom Chatfield's TED talk for more: [https://www.ted.com/talks/tom_chatfield_7_ways_games_reward_the_brain?language=en](https://www.ted.com/talks/tom_chatfield_7_ways_games_reward_the_brain?language=en)
 
-Once your points cross the hrpg_threshold, you'll get an extra point every time your score increases. This will effectively double the speed of your progress bar at that point.
+AnkiHabitica's progress bar emulates this behavior. After the bar reaches about 80%, it will progress twice as fast as it normally does.
 
 #### New in version 2.0
 * You now see your own avatar as the image in the message box! Hopefully Habitica will continue to support downloading your avatar's image... this is new in Habitica's api v3.
