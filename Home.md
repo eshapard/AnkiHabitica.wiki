@@ -15,11 +15,11 @@ AnkiHabitica places a progress bar on the bottom of the review screen.
 
 As you review, you earn points by answering questions, (optionally) hitting timeboxes, and (optionally) clearing decks.
 
-* 'Timeboxes' are hard-coded as 15 minutes of time spent reviewing cards. You may set your Anki timebox to whatever you like, but for this addon to keep track of how many timeboxes you've earned, I had to set a hard-coded consistent timebox.
+* 'Timeboxes' are hard-coded as 15 minutes of time spent reviewing cards. You may set your Anki timebox to whatever you like, but for this add-on to keep track of how many timeboxes you've earned, I had to set a hard-coded consistent timebox.
 
 As you earn points, your progress bar advances and once it reaches the end, the add-on scores your Anki Points habit on Habitica.com (will be created automatically).
 
-* Note: if the addon creates two habits by accident, jut delete one.
+* Note: if the add-on creates two habits by accident, jut delete one.
 
 After scoring your habit, a pop-up message box will tell you how many XP, HP, Mana, and Gold points you earned (if any) and it will announce if you've leveled up and if you've received any items..
 
@@ -27,15 +27,18 @@ After scoring your habit, a pop-up message box will tell you how many XP, HP, Ma
 
 ## Installation
 ### Auto Install
-In Anki, go to Tools >> Addons >> Browse & Install... and enter code 954979168.
+In Anki, go to Tools >> Add-ons >> Browse & Install... and enter code 954979168.
 
 ### Manual Install
-Install [ankihabitica.py](../tree/master/AnkiHabitica_v2.0) and the AnkiHabitica sub-directory to $HOME/Anki/addons/ directory Start Ank and run Tools >> Anki Habitica >> Setup Anki Habitica enter userID and apiKey from Habitica.
+Install [ankihabitica.py](../tree/master/AnkiHabitica_v2.0) and the AnkiHabitica sub-directory to $HOME/Anki/addons/ directory.
+
+## Configuration
+Start Ank and run Tools >> Anki Habitica >> Setup Anki Habitica enter userID and apiKey from Habitica.
 
 Habitica userID and apiKey: These are **NOT** your username and password! See the API section of the settings menu in habitica: [https://habitrpg.com/#/options/settings/api](https://habitrpg.com/#/options/settings/api)
 
-## Configuration
-Several options can be configured by editing the addon.
+Several options can be configured by editing the add-on. Anki makes it easy to edit. Just go to Tools >> Add-ons >> ankihabitica >> Edit...
+
 * sched = the reward schedule. Set to the number of points needed to score the Habitica habit.
 * step = how many points are represented by each tick of the progress bar. Increase this if you have a high payout schedule. Aim for a progress bar of 10-15 ticks.
 * tries_eq = scoring this many cards as incorrect (the again button) is the equivalent of a correct answer (gives you one point on the progress bar).
@@ -49,7 +52,7 @@ Several options can be configured by editing the addon.
 * show_popup = True/False: show popup after scoring.
 
 ##Tools Menu >> AnkiHabitica
-After installation, you'll find a submenu called *AnkiHabitica* under the Tools menu.
+After installation, you'll find a sub-menu called *AnkiHabitica* under the Tools menu.
 
 * Setup Anki Habitica: Enter your Habitica userID and APItoken.
 * Score Habitica Backlog: When you've earned a lot of points on another device, AnkiHabitica will catch up by scoring your habit up to three times in a row each time the progress bar reaches the end. To process the backlog in one fell swoop, run this item.
