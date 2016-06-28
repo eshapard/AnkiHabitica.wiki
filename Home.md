@@ -1,8 +1,8 @@
-Welcome to the AnkiHabitica wiki!
+# Welcome to the AnkiHabitica wiki!
 
-# Stable version: AnkiHabitica version 2.0
+* Stable version: AnkiHabitica version 2.0
 
-**NEW:** AnkiHabitica will now score you for reviews done on **any** device! For example, reviews done on ankiweb, ankidroid, ankimodile, or another computer running anki desktop are all accounted for. Due to the fact that AnkiHabitica stores a small amount of scoring information in the notes field of your Habitica habit, you can also run AnkiHabitica on multiple computers without issue.
+* **NEW:** AnkiHabitica will now score you for reviews done on **any** device! For example, reviews done on ankiweb, ankidroid, ankimodile, or another computer running anki desktop are all accounted for. Due to the fact that AnkiHabitica stores a small amount of scoring information in the notes field of your Habitica habit, you can also run AnkiHabitica on multiple computers without issue.
 
 AnkiHabitica places a progress bar on the bottom of the review screen. 
 
@@ -26,7 +26,7 @@ After scoring your habit, a pop-up message box will tell you how many XP, HP, Ma
 ![](http://virtueacademy.us/images/AnkiHabitica_msgbox.png)
 
 ## Installation
-Install [ankihabitica.py](../AnkiHabitica) and the AnkiHabitica sub-directory to $HOME/Anki/addons/ directory Start Ank and run Tools >> Anki Habitica >> Setup Anki Habitica enter userID and apiKey from Habitica.
+Install [ankihabitica.py](../AnkiHabitica_v2.0) and the AnkiHabitica sub-directory to $HOME/Anki/addons/ directory Start Ank and run Tools >> Anki Habitica >> Setup Anki Habitica enter userID and apiKey from Habitica.
 
 Habitica userID and apiKey: These are **NOT** your username and password! See the API section of the settings menu in habitica: [https://habitrpg.com/#/options/settings/api](https://habitrpg.com/#/options/settings/api)
 
