@@ -39,6 +39,8 @@ Habitica userID and apiKey: These are **NOT** your username and password! See th
 
 Several options can be configured by editing the add-on. Anki makes it easy to edit. Just go to Tools >> Add-ons >> ankihabitica >> Edit...
 
+**Note:** setting one of the below options to zero disables checks for that item in the database. This will allow you to tweak the parameters for faster performance.
+
 * sched = the reward schedule. Set to the number of points needed to score the Habitica habit.
 * step = how many points are represented by each tick of the progress bar. Increase this if you have a high payout schedule. Aim for a progress bar of 10-15 ticks.
 * tries_eq = scoring this many cards as incorrect (the again button) is the equivalent of a correct answer (gives you one point on the progress bar).
@@ -47,7 +49,7 @@ Several options can be configured by editing the add-on. Anki makes it easy to e
 * timeboxpoints = how many points you earn for hitting a 'timebox' of 15 minutes (hard-coded to 15 min)
 * matured_eq = this number of matured cards gives us one point (matured = interval is now > 20 days)
 * learned_eq = this many newly learned cards gives us one point
-* deckpoints = how many points you earn for finishing a deck (0 by default)
+* deckpoints = how many points you earn for finishing a deck (0 by default) **Note:** Default is 0 because setting this to any other value will slow down Anki for users with large numbers of decks (most people do not have a large number of decks as the Anki documentation cautions against this).
 * show_mini_stats = True/False: show mini Habitica stat percentages
 * show_popup = True/False: show popup after scoring.
 
