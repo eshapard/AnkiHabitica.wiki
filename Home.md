@@ -1,7 +1,7 @@
 # Welcome to the AnkiHabitica wiki!
 
 * Stable version: AnkiHabitica version 2.0
-
+* **Update: 2018-03-20** Downloading of avatar images has been broken on Habitica's end for some time now. I have changed the code so that ankihabitica will not download avatar images by default. Instead, it will use a generic image.
 * **NEW:** AnkiHabitica will now score you for reviews done on **any** device! For example, reviews done on ankiweb, ankidroid, ankimodile, or another computer running anki desktop are all accounted for. Due to the fact that AnkiHabitica stores a small amount of scoring information in the notes field of your Habitica habit, you can also run AnkiHabitica on multiple computers without issue.
 
 AnkiHabitica places a progress bar on the bottom of the review screen. 
@@ -26,6 +26,7 @@ After scoring your habit, a pop-up message box will tell you how many XP, HP, Ma
 ![](http://virtueacademy.us/images/AnkiHabitica_msgbox.png)
 
 ## Installation
+
 ### Auto Install
 In Anki, go to Tools >> Add-ons >> Browse & Install... and enter code 954979168.
 
@@ -52,8 +53,11 @@ Several options can be configured by editing the add-on. Anki makes it easy to e
 * deckpoints = how many points you earn for finishing a deck (0 by default) **Note:** Default is 0 because setting this to any other value will slow down Anki for users with large numbers of decks (most people do not have a large number of decks as the Anki documentation cautions against this).
 * show_mini_stats = True/False: show mini Habitica stat percentages
 * show_popup = True/False: show popup after scoring.
+* download_avatar = True/**False**: Attempt to download an image of your avatar (currently broken on Habitica's end), or else use a generic image in pop-up messages. 
 
-##Tools Menu >> AnkiHabitica
+
+## Tools Menu >> AnkiHabitica
+
 After installation, you'll find a sub-menu called *AnkiHabitica* under the Tools menu.
 
 * Setup Anki Habitica: Enter your Habitica userID and APItoken.
@@ -61,6 +65,7 @@ After installation, you'll find a sub-menu called *AnkiHabitica* under the Tools
 * Refresh Habitica Avatar: In testing this addon, I noticed that occasionally the avatar I downloaded would look a little funky. This is probably due to occasional changes Habitica makes to the image files; which can cause temporary problems. Run this menu item to re-download the avatar again, hopefully getting the correct image this time.
 
 ### Notes
+
 AnkiHabitica stores some necessary information in the notes field of your Habitica habit. Do not edit the notes field unless you really know what you're doing.
 
 The *Score Habitica Backlog* function is limited to scoring your habit a maximum of 25 times in a row. This is to prevent the application from appearing to hang; causing the user to think Anki has crashed. In future versions, I may implement a progress bar notification, but for now, this is how it is.
@@ -70,6 +75,7 @@ Apparently, video game players start to get impatient when the progress bar is a
 AnkiHabitica's progress bar emulates this behavior. After the bar reaches about 80%, it will progress twice as fast as it normally does.
 
 #### New in version 2.0
+
 * You now see your own avatar as the image in the message box! Hopefully Habitica will continue to support downloading your avatar's image... this is new in Habitica's api v3.
 * AnkiHabitica draws all information about scoring from Anki's database. This means that **reviews on other devices (such as smartphones) are accounted for**. AnkiHabitica can even be installed on more than one machine and you won't be scored twice.
 * Better error handling for when the configuration file if not set up correctly. Add-on now gives informative error messages.
