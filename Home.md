@@ -1,7 +1,7 @@
 # Welcome to the AnkiHabitica wiki!
 
 * Stable version: AnkiHabitica version 2.0
-* **Update: 2018-03-20** Downloading of avatar images has been broken on Habitica's end for some time now. I have changed the code so that ankihabitica will not download avatar images by default. Instead, it will use a generic image.
+* **Update: 2018-03-20** Downloading of avatar images has been [broken on Habitica's end for some time now](https://github.com/HabitRPG/habitica/issues/9489). I have changed the code so that ankihabitica will not download avatar images by default. Instead, it will use a generic image.
 * **NEW:** AnkiHabitica will now score you for reviews done on **any** device! For example, reviews done on ankiweb, ankidroid, ankimodile, or another computer running anki desktop are all accounted for. Due to the fact that AnkiHabitica stores a small amount of scoring information in the notes field of your Habitica habit, you can also run AnkiHabitica on multiple computers without issue.
 
 AnkiHabitica places a progress bar on the bottom of the review screen. 
