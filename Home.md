@@ -6,7 +6,7 @@
 
 AnkiHabitica places a progress bar on the bottom of the review screen. 
 
-![](http://virtueacademy.us/images/AnkiHabitica_progbar.png)
+![](https://github.com/eshapard/AnkiHabitica/blob/master/AnkiHabitica_progbar.png?raw=true)
 
 * Progress Bar: Progresses as you answer cards, complete decks, etc.
 * Health %: Your Habitica avatar's health as a percentage.
