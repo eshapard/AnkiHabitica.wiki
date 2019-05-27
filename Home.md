@@ -23,7 +23,7 @@ As you earn points, your progress bar advances and once it reaches the end, the 
 
 After scoring your habit, a pop-up message box will tell you how many XP, HP, Mana, and Gold points you earned (if any) and it will announce if you've leveled up and if you've received any items..
 
-![](http://virtueacademy.us/images/AnkiHabitica_msgbox.png)
+![](https://github.com/eshapard/AnkiHabitica/blob/master/AnkiHabitica_msgbox.png?raw=true)
 
 ## Installation
 
